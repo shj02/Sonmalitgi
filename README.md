@@ -76,15 +76,6 @@
 
 ---
 
-## 📅 6. 개발 로드맵 (Development Roadmap)
-
-- **Phase 1 (1~4주차)**: 기획 확정, 개발 환경 구축, MediaPipe 기반 AI Hub 데이터 키포인트 전처리 파이프라인 구성
-- **Phase 2 (5~8주차)**: ST-GCN/LSTM 기반 수어 동작 인식 모델 학습 및 분류 정확도 최적화
-- **Phase 3 (9~11주차)**: FastAPI - WebSocket 기반 실시간 통신 파이프라인 구축 및 LLM 대화/교정 모듈 연동
-- **Phase 4 (12~14주차)**: 3분할 학습/대화 UI 구현, Audio Visualizer 시각 연출 연동, 통합 테스트 및 시스템 배포
-
----
-
-## 📄 7. 라이선스 (License)
+## 📄 6. 라이선스 (License)
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
