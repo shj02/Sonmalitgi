@@ -28,7 +28,7 @@
 ### 💬 2. LLM 기반 수어 소통 시뮬레이션 (LLM-based Sign Communication Simulation)
 - **3분할 화면 레이아웃**: `[실시간 캠 (Live Cam) | 대화 채팅창 (Chat) | Visual AI (Audio Visualizer)]`
 - **수어 ➔ 텍스트 자동 번역**: 연속 손동작을 인식하여 대화 채팅창 내 텍스트 메시지로 실시간 변환 및 입력
-- **LLM 기반 인터랙티브 대화**: Google Gemini API를 연동하여 입력된 수어 텍스트에 맞춘 자연스러운 답변 생성 및 실시간 대화 유전
+- **LLM 기반 인터랙티브 대화**: OpenAI GPT-4o-mini를 연동하여 입력된 수어 텍스트에 맞춘 자연스러운 답변 생성 및 실시간 대화 유전
 - **AI 튜터링 피드백**: 문맥에 맞지 않거나 오용된 수어 표현 감지 시 LLM 튜터가 맞춤 교정 팁 제시
 
 ---
@@ -49,7 +49,7 @@
 ### 3️⃣ Backend AI Pipeline (FastAPI 서버 엔진)
 * **Vision Pipeline (영상 처리)**: OpenCV 및 MediaPipe Hands를 활용해 21개 손가락 관절 키포인트 실시간 추출
 * **Gesture Classifier (동작 분류)**: 추출된 랜드마크 시퀀스를 ST-GCN / LSTM 모델에 전달하여 수어 단어 및 문장 분류
-* **LLM Engine (대화 및 교정)**: 인식된 수어 텍스트를 Google Gemini API에 전달하여 문맥에 맞는 자연스러운 답변 및 문법 교정 팁 생성
+* **LLM Engine (대화 및 교정)**: 인식된 수어 텍스트를 OpenAI GPT-4o-mini에 전달하여 문맥에 맞는 자연스러운 답변 및 문법 교정 팁 생성
 
 ---
 
@@ -58,7 +58,7 @@
 ### Vision & AI Engine
 - **Vision Pipeline**: OpenCV, MediaPipe Hands (웹캠 기반 21개 관절 키포인트 실시간 추출)
 - **Gesture Classification**: PyTorch / TensorFlow, ST-GCN (Spatial-Temporal Graph Convolutional Networks), LSTM
-- **LLM Engine**: Google Gemini API / OpenAI GPT-4o-mini (대화 생성 및 문법 교정)
+- **LLM Engine**: OpenAI GPT-4o-mini (대화 생성 및 문법 교정)
 
 ### Backend & Frontend
 - **Backend Framework**: Python FastAPI, Spring Boot
