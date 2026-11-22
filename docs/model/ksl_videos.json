@@ -1,0 +1,650 @@
+{
+ "안녕하세요": {
+  "id": 1802,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/ULWil3BHtmN12SQ3.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/ULWil3BHtmN12SQ3.jpg",
+  "title": ""
+ },
+ "반갑다": {
+  "id": 476,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202312/C9s64MPZIqMcppmv.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202312/C9s64MPZIqMcppmv.jpg",
+  "title": ""
+ },
+ "감사합니다": {
+  "id": 226,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202210/20/nDQMoK4FM7pa4iRY.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202210/20/nDQMoK4FM7pa4iRY.jpg",
+  "title": ""
+ },
+ "미안합니다": {
+  "id": 1741,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/bCa9KTDF9CowNAQ4.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/bCa9KTDF9CowNAQ4.jpg",
+  "title": ""
+ },
+ "괜찮다": {
+  "id": 97,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202302/uUcafOen4qw6BVF9.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202302/uUcafOen4qw6BVF9.jpg",
+  "title": ""
+ },
+ "만나다": {
+  "id": 159,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/1aUmXPwWHAsAMQJh.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/1aUmXPwWHAsAMQJh.jpg",
+  "title": ""
+ },
+ "이름": {
+  "src": "sldict",
+  "id": 7059,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627715/MOV000256668_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7059&top_category=CTE",
+  "title": ""
+ },
+ "좋다": {
+  "id": 1843,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/z7NGECc3Zt5Xyblb.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/z7NGECc3Zt5Xyblb.jpg",
+  "title": ""
+ },
+ "가족": {
+  "id": 257,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/21/YP2ZBImKUroncap7.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/21/YP2ZBImKUroncap7.jpg",
+  "title": ""
+ },
+ "카페": {
+  "src": "sldict",
+  "id": 15759,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20160325/271574/MOV000273265_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=15759&top_category=SPE",
+  "title": ""
+ },
+ "지하철": {
+  "src": "sldict",
+  "id": 9855,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191022/630168/MOV000258529_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=9855&top_category=CTE",
+  "title": ""
+ },
+ "싫다": {
+  "id": 1569,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202309/VbF8azcXAs2rvkmO.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202309/VbF8azcXAs2rvkmO.jpg",
+  "title": ""
+ },
+ "슬프다": {
+  "src": "sldict",
+  "id": 7240,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191016/628057/MOV000256235_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7240&top_category=CTE",
+  "title": ""
+ },
+ "행복": {
+  "src": "sldict",
+  "id": 10223,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191025/630748/MOV000237400_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10223&top_category=CTE",
+  "title": ""
+ },
+ "화나다": {
+  "src": "sldict",
+  "id": 1086,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20190918/615455/MOV000237775_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=1086&top_category=CTE",
+  "title": ""
+ },
+ "엄마": {
+  "id": 1812,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/J1Hp2oInFBqh95Lu.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/J1Hp2oInFBqh95Lu.jpg",
+  "title": ""
+ },
+ "여동생": {
+  "src": "sldict",
+  "id": 8473,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191021/629690/MOV000255566_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8473&top_category=CTE",
+  "title": ""
+ },
+ "남편": {
+  "src": "sldict",
+  "id": 6618,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627512/MOV000251575_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6618&top_category=CTE",
+  "title": ""
+ },
+ "아내": {
+  "src": "sldict",
+  "id": 11062,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191016/628334/MOV000241141_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11062&top_category=CTE",
+  "title": ""
+ },
+ "친구": {
+  "id": 488,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/11/lomYCdBd8GZwzr43.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/11/lomYCdBd8GZwzr43.jpg",
+  "title": ""
+ },
+ "할머니": {
+  "src": "sldict",
+  "id": 10284,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191025/630754/MOV000236360_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10284&top_category=CTE",
+  "title": ""
+ },
+ "할아버지": {
+  "src": "sldict",
+  "id": 1392,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191001/623707/MOV000236366_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=1392&top_category=CTE",
+  "title": ""
+ },
+ "외할머니": {
+  "src": "sldict",
+  "id": 10855,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200821/732937/MOV000257072_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10855&top_category=CTE",
+  "title": ""
+ },
+ "작은엄마": {
+  "src": "sldict",
+  "id": 10759,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20221014/1040140/MOV000360617_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10759&top_category=CTE",
+  "title": ""
+ },
+ "큰아버지": {
+  "src": "sldict",
+  "id": 6102,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20221020/1042619/MOV000361003_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6102&top_category=CTE",
+  "title": ""
+ },
+ "아이": {
+  "id": 324,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/11/3XsscRuUhqnytUD1.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/11/3XsscRuUhqnytUD1.jpg",
+  "title": ""
+ },
+ "커피": {
+  "src": "sldict",
+  "id": 8198,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191021/629529/MOV000257758_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8198&top_category=CTE",
+  "title": ""
+ },
+ "음료수": {
+  "id": 755,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/Awg5sRbsTfRLifwb.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/Awg5sRbsTfRLifwb.jpg",
+  "title": ""
+ },
+ "밥": {
+  "src": "sldict",
+  "id": 5225,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20201211/785278/MOV000357032_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=5225&top_category=CTE",
+  "title": ""
+ },
+ "주세요": {
+  "src": "sldict",
+  "id": 6980,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200811/727524/MOV000257399_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6980&top_category=CTE",
+  "title": ""
+ },
+ "얼마": {
+  "src": "sldict",
+  "id": 7806,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191101/633180/MOV000255265_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7806&top_category=CTE",
+  "title": ""
+ },
+ "돈": {
+  "id": 1716,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/sDHI9yvYxwZQFAPW.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202410/sDHI9yvYxwZQFAPW.jpg",
+  "title": ""
+ },
+ "카드": {
+  "src": "sldict",
+  "id": 9962,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191024/630549/MOV000257612_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=9962&top_category=CTE",
+  "title": ""
+ },
+ "계산": {
+  "src": "sldict",
+  "id": 6933,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627662/MOV000249954_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6933&top_category=CTE",
+  "title": ""
+ },
+ "영수증": {
+  "src": "sldict",
+  "id": 8169,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191021/629484/MOV000256027_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8169&top_category=CTE",
+  "title": ""
+ },
+ "사다": {
+  "id": 279,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202311/S5WwO0raKSrjF4uL.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202311/S5WwO0raKSrjF4uL.jpg",
+  "title": ""
+ },
+ "만원": {
+  "id": 959,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/1ivD9jZaa3GzDgze.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/1ivD9jZaa3GzDgze.jpg",
+  "title": ""
+ },
+ "버스": {
+  "src": "sldict",
+  "id": 11656,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191028/632023/MOV000253037_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11656&top_category=CTE",
+  "title": ""
+ },
+ "택시": {
+  "src": "sldict",
+  "id": 120,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200819/731449/MOV000234643_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=120&top_category=CTE",
+  "title": ""
+ },
+ "기차": {
+  "src": "sldict",
+  "id": 6829,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627607/MOV000249874_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6829&top_category=CTE",
+  "title": ""
+ },
+ "공항": {
+  "src": "sldict",
+  "id": 4631,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191011/626505/MOV000249002_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=4631&top_category=CTE",
+  "title": ""
+ },
+ "서울역": {
+  "src": "sldict",
+  "id": 8569,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20220801/1004533/MOV000359664_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8569&top_category=CTE",
+  "title": ""
+ },
+ "표": {
+  "src": "sldict",
+  "id": 2488,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20201210/784508/MOV000356932_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=2488&top_category=CTE",
+  "title": ""
+ },
+ "타다": {
+  "src": "sldict",
+  "id": 4463,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20221020/1042797/MOV000361041_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=4463&top_category=CTE",
+  "title": ""
+ },
+ "내리다": {
+  "src": "sldict",
+  "id": 6177,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191011/626618/MOV000251848_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6177&top_category=CTE",
+  "title": ""
+ },
+ "도착": {
+  "src": "sldict",
+  "id": 10336,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191025/630756/MOV000252329_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10336&top_category=CTE",
+  "title": ""
+ },
+ "어디": {
+  "src": "sldict",
+  "id": 8799,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200820/732429/MOV000243844_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8799&top_category=CTE",
+  "title": ""
+ },
+ "여기": {
+  "src": "sldict",
+  "id": 8472,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191021/629689/MOV000255560_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8472&top_category=CTE",
+  "title": ""
+ },
+ "길": {
+  "src": "sldict",
+  "id": 6724,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627555/MOV000250010_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6724&top_category=CTE",
+  "title": ""
+ },
+ "왼쪽": {
+  "src": "sldict",
+  "id": 12035,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191029/632241/MOV000257078_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=12035&top_category=CTE",
+  "title": ""
+ },
+ "오른쪽": {
+  "src": "sldict",
+  "id": 6036,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191011/626559/MOV000256467_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6036&top_category=CTE",
+  "title": ""
+ },
+ "사거리": {
+  "src": "sldict",
+  "id": 673,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20240118/1261095/MOV000361354_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=673&top_category=CTE",
+  "title": ""
+ },
+ "신호등": {
+  "src": "sldict",
+  "id": 10794,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191025/630948/MOV000257311_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10794&top_category=CTE",
+  "title": ""
+ },
+ "횡단보도": {
+  "src": "sldict",
+  "id": 14063,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20160325/259587/MOV000268444_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=14063&top_category=SPE",
+  "title": ""
+ },
+ "좌회전": {
+  "src": "sldict",
+  "id": 13943,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20160325/258576/MOV000268022_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=13943&top_category=SPE",
+  "title": ""
+ },
+ "우회전": {
+  "src": "sldict",
+  "id": 13818,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20160325/257560/MOV000267539_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=13818&top_category=SPE",
+  "title": ""
+ },
+ "가다": {
+  "src": "sldict",
+  "id": 11796,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191028/632050/MOV000249486_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11796&top_category=CTE",
+  "title": ""
+ },
+ "오다": {
+  "src": "sldict",
+  "id": 7704,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191016/628281/MOV000256338_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7704&top_category=CTE",
+  "title": ""
+ },
+ "병원": {
+  "src": "sldict",
+  "id": 24010,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191101/633254/MOV000260406_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=24010&top_category=CTE",
+  "title": ""
+ },
+ "은행": {
+  "src": "sldict",
+  "id": 11464,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200825/735744/MOV000235075_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11464&top_category=CTE",
+  "title": ""
+ },
+ "화장실": {
+  "src": "sldict",
+  "id": 971,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20190918/615444/MOV000237322_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=971&top_category=CTE",
+  "title": ""
+ },
+ "백화점": {
+  "src": "sldict",
+  "id": 6146,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191011/626604/MOV000252903_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6146&top_category=CTE",
+  "title": ""
+ },
+ "지도": {
+  "id": 868,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/5lTGgO8FVVqAMk2B.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/5lTGgO8FVVqAMk2B.jpg",
+  "title": ""
+ },
+ "갈아타다": {
+  "id": 813,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202312/oBQuy40hkM1TcnkV.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202312/oBQuy40hkM1TcnkV.jpg",
+  "title": ""
+ },
+ "나쁘다": {
+  "src": "sldict",
+  "id": 4535,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191007/625081/MOV000248926_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=4535&top_category=CTE",
+  "title": ""
+ },
+ "피곤하다": {
+  "src": "sldict",
+  "id": 12438,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200819/731444/MOV000250100_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=12438&top_category=CTE",
+  "title": ""
+ },
+ "아프다": {
+  "src": "sldict",
+  "id": 5621,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200824/735172/MOV000246972_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=5621&top_category=CTE",
+  "title": ""
+ },
+ "배고프다": {
+  "src": "sldict",
+  "id": 9387,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191017/628481/MOV000248310_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=9387&top_category=CTE",
+  "title": ""
+ },
+ "졸리다": {
+  "src": "sldict",
+  "id": 12117,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200824/735073/MOV000259232_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=12117&top_category=CTE",
+  "title": ""
+ },
+ "힘들다": {
+  "src": "sldict",
+  "id": 4178,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191007/624875/MOV000242040_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=4178&top_category=CTE",
+  "title": ""
+ },
+ "춥다": {
+  "id": 1543,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/jQ5m4Bki4GJGhTln.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/jQ5m4Bki4GJGhTln.jpg",
+  "title": ""
+ },
+ "따뜻하다": {
+  "id": 1497,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/dCVGd5etzt8QLG8F.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/dCVGd5etzt8QLG8F.jpg",
+  "title": ""
+ },
+ "오늘": {
+  "id": 1530,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/6flPalUaLCIDNWB3.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/6flPalUaLCIDNWB3.jpg",
+  "title": ""
+ },
+ "하루": {
+  "src": "sldict",
+  "id": 9297,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191022/630048/MOV000236186_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=9297&top_category=CTE",
+  "title": ""
+ },
+ "밤": {
+  "src": "sldict",
+  "id": 11241,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191016/628064/MOV000241223_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11241&top_category=CTE",
+  "title": ""
+ },
+ "약속": {
+  "src": "sldict",
+  "id": 12710,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191015/627703/MOV000250441_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=12710&top_category=CTE",
+  "title": ""
+ },
+ "나": {
+  "src": "sldict",
+  "id": 11536,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191028/631984/MOV000248548_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11536&top_category=CTE",
+  "title": ""
+ },
+ "수고": {
+  "src": "sldict",
+  "id": 6096,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191011/626590/MOV000252866_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6096&top_category=CTE",
+  "title": ""
+ },
+ "당신": {
+  "src": "sldict",
+  "id": 11845,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200824/735063/MOV000251321_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11845&top_category=CTE",
+  "title": ""
+ },
+ "나이": {
+  "id": 249,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202210/20/gwgVlgw4beZ3MH4I.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202210/20/gwgVlgw4beZ3MH4I.jpg",
+  "title": ""
+ },
+ "학교": {
+  "id": 1546,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/3Qq4w2F1bVzszAIk.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/main/202310/3Qq4w2F1bVzszAIk.jpg",
+  "title": ""
+ },
+ "회사": {
+  "src": "sldict",
+  "id": 11237,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191004/624386/MOV000241089_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11237&top_category=CTE",
+  "title": ""
+ },
+ "사람": {
+  "src": "sldict",
+  "id": 8239,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191021/629598/MOV000253926_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8239&top_category=CTE",
+  "title": ""
+ },
+ "누구": {
+  "src": "sldict",
+  "id": 5394,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191010/626184/MOV000252707_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=5394&top_category=CTE",
+  "title": ""
+ },
+ "서울": {
+  "id": 995,
+  "video": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/OPUUOTWkdwdlKqH6.mp4",
+  "thumb": "https://ksldict.korean.go.kr/kslserv/signFile/video/202212/30/OPUUOTWkdwdlKqH6.jpg",
+  "title": ""
+ },
+ "형": {
+  "src": "sldict",
+  "id": 1004,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20190918/615446/MOV000237632_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=1004&top_category=CTE",
+  "title": ""
+ },
+ "누나": {
+  "src": "sldict",
+  "id": 5395,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200821/733566/MOV000252709_700X466.mp4",
+  "thumb": "",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=5395&top_category=CTE",
+  "title": ""
+ }
+}

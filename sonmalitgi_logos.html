@@ -1,0 +1,133 @@
+<meta charset="utf-8">
+<title>손말잇기 로고 후보</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* 레이아웃: 후보마다 큰 그림 + 내비게이션 크기 미리보기. 색은 손말잇기 UI와 같은 3색 (밝은 화면 하나) */
+  @font-face { font-family: "Omyu Pretty"; src: url("fonts/omyu-pretty.ttf") format("truetype"); font-display: swap; }
+  :root {
+    --navy: #102A43;
+    --cream: #FFF3C4;
+    --ivory: #FFFDF7;
+    --muted: #52667A;
+    --hand: "Omyu Pretty", "Malgun Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--ivory); color: var(--navy); font: 18px/1.5 var(--hand); }
+  main { max-width: 1040px; margin: 0 auto; padding-block: 32px 48px;
+         padding-left: max(16px, env(safe-area-inset-left, 0px));
+         padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1 { margin: 0; font-size: 34px; line-height: 1.2; font-weight: 400; }
+  .lead { margin: 6px 0 24px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .card { min-width: 0; background: var(--cream); border-radius: 16px; padding: 18px; display: grid; gap: 12px; align-content: start; }
+  .big { aspect-ratio: 23 / 17; max-width: 100%; color: var(--navy); display: block; width: 100%; }
+  .row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; align-items: center; }
+  .chip { width: 74px; height: 74px; border-radius: 14px; background: var(--navy); color: var(--cream); display: grid; place-items: center; }
+  .chip svg { width: 62px; height: 46px; display: block; }
+  h2 { margin: 0; font-size: 22px; line-height: 1.2; font-weight: 400; }
+  .row p { margin: 2px 0 0; font-size: 16px; line-height: 1.35; color: var(--muted); }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- 선을 살짝 떨리게 해서 손으로 그린 느낌을 냄 -->
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="1" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.500" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <symbol id="logoBubble" viewBox="0 0 230 170">
+    <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 52C30 34 46 26 64 26L134 25L150 11"/>
+      <path d="M186 26C210 32 216 54 208 70C200 86 188 92 172 92L60 95"/>
+      <path d="M178 72L72 76C44 78 24 94 24 114C24 130 36 142 52 145"/>
+      <path d="M78 159L94 145L162 143C180 143 196 135 204 119"/>
+      <path d="M152 26H176M152 44H176M152 60H176"/>
+      <path d="M62 112H88M62 127H88M62 143H82"/>
+    </g>
+  </symbol>
+
+  <symbol id="logoRibbon" viewBox="0 0 230 170">
+    <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M184 52C150 34 110 30 80 37C50 44 34 64 36 82C38 98 48 106 56 108C90 120 150 120 176 100C198 112 202 128 196 138C184 160 140 172 100 168C80 166 64 158 50 148"/>
+      <path d="M56 108C90 84 132 78 176 100"/>
+      <path d="M154 58C164 60 172 66 180 72M150 74C158 76 168 82 176 88"/>
+      <path d="M66 126L86 132M58 138L80 146"/>
+    </g>
+  </symbol>
+
+  <symbol id="logoHand" viewBox="0 0 230 170">
+    <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M62 14H168C190 14 204 28 204 50V94C204 116 190 130 168 130H92L62 156V130C40 130 26 116 26 94V50C26 28 40 14 62 14Z"/>
+      <path d="M92 104V60M108 102V48M124 102V52M140 106V66"/>
+      <path d="M92 104L72 84M92 104C100 120 130 120 140 106"/>
+      <path d="M158 56L170 46M162 78L178 76"/>
+    </g>
+  </symbol>
+
+  <symbol id="logoLink" viewBox="0 0 230 170">
+    <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M26 128C24 82 56 48 96 48C128 48 146 72 140 96C136 114 112 120 100 104"/>
+      <path d="M204 42C206 88 174 122 134 122C102 122 84 98 90 74C94 56 118 50 130 66"/>
+      <path d="M14 112L8 96M30 96L28 80"/>
+      <path d="M216 58L222 74M200 74L202 90"/>
+    </g>
+  </symbol>
+
+  <symbol id="logoWord" viewBox="0 0 230 170">
+    <text x="28" y="72" fill="currentColor" font-family="Omyu Pretty, Malgun Gothic, sans-serif" font-size="58">손말</text>
+    <text x="96" y="152" fill="currentColor" font-family="Omyu Pretty, Malgun Gothic, sans-serif" font-size="58">잇기</text>
+    <g filter="url(#rough)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M154 46C204 42 214 92 160 92L70 94C36 96 26 126 56 136L84 136"/>
+      <path d="M170 28L190 22M176 40L198 36"/>
+    </g>
+  </symbol>
+</svg>
+
+<main>
+  <h1>손말잇기 로고 후보</h1>
+  <p class="lead">가져온 그림처럼 이어진 선과 짧은 선 세 줄을 살렸어요. 왼쪽 아래 남색 칸은 내비게이션에 넣었을 때의 크기예요.</p>
+
+  <div class="grid">
+    <section class="card">
+      <svg class="big" role="img" aria-label="이어진 말풍선 로고"><use href="#logoBubble"/></svg>
+      <div class="row">
+        <div class="chip"><svg aria-hidden="true"><use href="#logoBubble"/></svg></div>
+        <div><h2>이어진 말풍선</h2><p>두 말풍선이 선 하나로 이어져요. 두 번째 그림에 가까워요.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <svg class="big" role="img" aria-label="도는 고리 로고"><use href="#logoRibbon"/></svg>
+      <div class="row">
+        <div class="chip"><svg aria-hidden="true"><use href="#logoRibbon"/></svg></div>
+        <div><h2>도는 고리</h2><p>끊기지 않고 이어지는 대화예요. 첫 번째 그림에 가까워요.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <svg class="big" role="img" aria-label="말풍선 속 손 로고"><use href="#logoHand"/></svg>
+      <div class="row">
+        <div class="chip"><svg aria-hidden="true"><use href="#logoHand"/></svg></div>
+        <div><h2>말풍선 속 손</h2><p>손으로 말한다는 뜻이 가장 바로 보여요.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <svg class="big" role="img" aria-label="맞잡은 고리 로고"><use href="#logoLink"/></svg>
+      <div class="row">
+        <div class="chip"><svg aria-hidden="true"><use href="#logoLink"/></svg></div>
+        <div><h2>맞잡은 고리</h2><p>두 사람이 걸어 잇는 손가락을 줄인 모양이에요.</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <svg class="big" role="img" aria-label="잇는 글자 로고"><use href="#logoWord"/></svg>
+      <div class="row">
+        <div class="chip"><svg aria-hidden="true"><use href="#logoWord"/></svg></div>
+        <div><h2>잇는 글자</h2><p>손말과 잇기를 선 하나로 이어요. 이름이 바로 읽혀요.</p></div>
+      </div>
+    </section>
+  </div>
+</main>

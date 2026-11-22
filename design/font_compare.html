@@ -1,0 +1,59 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>손말잇기 폰트 비교</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gamja+Flower&family=Hi+Melody&family=Poor+Story&family=Dongle:wght@400;700&family=Jua&display=swap">
+<style>
+  /* 지금 화면과 같은 색으로, 폰트만 바꿔서 같은 문장을 나란히 보여줌 */
+  @font-face { font-family: "Omyu Pretty"; src: url("../fonts/omyu-pretty.ttf") format("truetype"); font-display: swap; }
+  :root { --ink: #7B9ACC; --text: #2F3E5C; --panel: #FCF6F5; --ground: #EEF2F9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--text); font: 15px/1.5 "Malgun Gothic", sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .lead { margin: 0 0 20px; color: #5A6888; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 2px solid var(--ink); border-radius: 16px; overflow: hidden; }
+  .label { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 10px 16px;
+           background: var(--ink); color: var(--panel); font-size: 14px; }
+  .label b { font-size: 16px; }
+  .sample { padding: 16px; display: grid; gap: 10px; }
+  .logo { font-size: 34px; line-height: 1.05; color: var(--ink); }
+  .word { font-size: 30px; line-height: 1.1; }
+  .bubble { justify-self: start; background: var(--ground); padding: 8px 14px; border-radius: 18px 18px 18px 6px; font-size: 18px; }
+  .bubble.me { justify-self: end; background: var(--ink); color: var(--panel); border-radius: 18px 18px 6px 18px; }
+  .small { font-size: 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 6px 14px; border-radius: 999px; background: var(--ink); color: var(--panel); font-size: 16px; }
+  .btn.light { background: var(--ground); color: var(--text); }
+</style>
+<main>
+  <h1>손말잇기 폰트 비교</h1>
+  <p class="lead">맨 앞이 지금 쓰는 오뮤 다예쁨체예요. 나머지는 Google Fonts라서 공개 사이트(GitHub Pages)에 써도 돼요.</p>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+  const FONTS = [
+    ['Omyu Pretty', '오뮤 다예쁨체', '지금 쓰는 폰트 · 공개 배포 불가'],
+    ['Gaegu', 'Gaegu (개구)', '손글씨, 굵은 글씨 있음'],
+    ['Gamja Flower', 'Gamja Flower (감자꽃)', '동글동글 손글씨'],
+    ['Hi Melody', 'Hi Melody (하이멜로디)', '얇은 손글씨'],
+    ['Poor Story', 'Poor Story (서툰 이야기)', '삐뚤빼뚤 손글씨'],
+    ['Dongle', 'Dongle (동글)', '말랑한 둥근 글씨, 글자가 작게 보여서 크게 써야 함'],
+    ['Jua', 'Jua (주아)', '처음 시안에 썼던 동글한 글씨'],
+  ];
+  document.getElementById('grid').innerHTML = FONTS.map(([family, name, note]) => `
+    <section class="card">
+      <div class="label"><b>${name}</b><span>${note}</span></div>
+      <div class="sample" style="font-family: '${family}', 'Malgun Gothic', sans-serif">
+        <div class="logo">손말<br>잇기</div>
+        <div class="word">안녕하세요</div>
+        <div class="bubble">오늘 배울 수어는 안녕하세요예요!</div>
+        <div class="bubble me">커피 주세요</div>
+        <div class="small">1. 왼쪽 팔을 앞으로 내밀어요 · 인식 결과: 거의 비슷해요! 92%</div>
+        <div class="row"><span class="btn">학습</span><span class="btn">대화</span><span class="btn light">녹화 시작</span></div>
+      </div>
+    </section>`).join('');
+</script>

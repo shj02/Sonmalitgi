@@ -1,0 +1,22 @@
+# 파이썬 환경, 캐시
+venv/
+__pycache__/
+
+# 사용자 녹화(관절 좌표)와 AI Hub 데이터에서 뽑은 샘플: 공개하면 안 됨
+recordings/
+model/compare_samples.npz
+model/service_samples.npz
+test/cases.json
+test/sentence_cases.json
+test/multi_cases.json
+viewer.html
+viewer_data/
+
+# 오뮤 다예쁨체: 라이선스상 재배포 금지라 저장소에 올리지 않음 (사이트는 Google Fonts의 Poor Story 사용)
+fonts/
+
+# 앱 설정
+.claude/
+
+# 비밀 값 (나중에 LLM 키를 넣을 곳)
+.env

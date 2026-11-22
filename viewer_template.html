@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>손말잇기 뼈대 비교</title>
+<style>
+  :root {
+    --bg: #f6f6f6; --panel: #ffffff; --text: #3b3f29; --muted: #767857; --line: #d9dacb;
+    --accent: #4a533c; --chip: #ecedde; --canvas: #fbfbf7;
+    --pose: #979a6d; --lh: #2f6fd6; --rh: #d6452f; --ghost: rgba(120,120,120,.35);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1d17; --panel: #26281f; --text: #ecedde; --muted: #b3b597; --line: #3d4032;
+      --accent: #c9cca3; --chip: #33362a; --canvas: #202219;
+      --pose: #c9cca3; --lh: #6ea0ff; --rh: #ff7a63; --ghost: rgba(200,200,200,.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 "Malgun Gothic", system-ui, sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: 20px 16px 40px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+  .words { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  button { font: inherit; color: var(--text); background: var(--chip); border: 1px solid var(--line);
+           border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+  button.on { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .card h2 { font-size: 15px; margin: 0 0 8px; }
+  .list { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; min-height: 30px; }
+  .list button { font-size: 13px; padding: 2px 10px; }
+  canvas { width: 100%; aspect-ratio: 1; background: var(--canvas); border-radius: 8px; display: block; }
+  .info { font-size: 13px; color: var(--muted); margin-top: 6px; min-height: 20px; }
+  .ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 14px 0; }
+  .ctrl input[type=range] { flex: 1; min-width: 160px; }
+  label { font-size: 14px; display: inline-flex; align-items: center; gap: 4px; }
+  .legend { font-size: 13px; color: var(--muted); }
+  .legend b { font-weight: 600; }
+  .empty { font-size: 13px; color: var(--muted); }
+  .score { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .score .big { font-size: 26px; font-weight: 700; color: var(--accent); }
+  .score .big small { font-size: 14px; font-weight: 400; color: var(--muted); }
+  .wrow { display: flex; align-items: center; gap: 8px; font-size: 14px; padding: 3px 0;
+          border-top: 1px solid var(--line); cursor: pointer; }
+  .wrow:first-of-type { border-top: 0; }
+  .wrow .w { width: 56px; font-weight: 600; }
+  .wrow .marks { letter-spacing: 2px; }
+  .wrow .why { color: var(--muted); font-size: 12px; margin-left: auto; text-align: right; }
+  .note { font-size: 13px; color: var(--muted); margin: -6px 0 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>학습 데이터 vs 웹캠 뼈대 비교</h1>
+  <div class="sub">목을 원점, 어깨 너비를 1로 맞춘 좌표 (모델이 실제로 보는 값). 두 쪽 모두 60프레임이라 같은 시점끼리 맞춰서 재생돼요.</div>
+
+  <div class="score" id="score"></div>
+  <div class="note">정확도 = 지금 단계 단어 안에서만 골랐을 때 1등이 정답인 비율 (레슨·퀴즈 상황). 단어 줄을 누르면 그 단어로 이동해요.</div>
+
+  <div class="words" id="stages"></div>
+  <div class="words" id="words"></div>
+
+  <div class="ctrl">
+    <button id="play">⏸ 멈춤</button>
+    <input type="range" id="frame" min="0" max="59" value="0">
+    <span id="fno">0 / 59</span>
+    <label><select id="speed"><option value="0.5">0.5배</option><option value="1" selected>1배</option><option value="2">2배</option></select></label>
+    <label><input type="checkbox" id="mirror"> 거울로 보기</label>
+    <label><input type="checkbox" id="trail" checked> 손목 궤적</label>
+    <label><input type="checkbox" id="ghost"> 웹캠 위에 학습 데이터 겹치기</label>
+  </div>
+  <div class="legend"><b style="color:var(--lh)">■ 왼손</b> &nbsp; <b style="color:var(--rh)">■ 오른손</b> &nbsp; 점선 손 = 웹캠에서 안 잡혀서 채운 프레임 &nbsp; 기본 화면은 수어하는 사람을 마주 보는 방향 (내 오른손이 화면 왼쪽)</div>
+
+  <div class="grid" style="margin-top:12px">
+    <section class="card">
+      <h2>학습 데이터 (AI Hub, 테스트 사람 04·10·16)</h2>
+      <div class="list" id="tlist"></div>
+      <canvas id="tc" width="600" height="600"></canvas>
+      <div class="info" id="tinfo"></div>
+    </section>
+    <section class="card">
+      <h2>내 웹캠 녹화</h2>
+      <div class="list" id="clist"></div>
+      <canvas id="cc" width="600" height="600"></canvas>
+      <div class="info" id="cinfo"></div>
+    </section>
+  </div>
+</main>
+<script>
+const INDEX = /*INDEX*/null;
+let DATA = { train: [], cam: [] }, stage = 0;
+const POSE = [[0,1],[1,2],[2,3],[3,4],[1,5],[5,6],[6,7]];
+const HAND = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],
+              [9,13],[13,14],[14,15],[15,16],[13,17],[0,17],[17,18],[18,19],[19,20]];
+const X0 = -2.2, X1 = 2.2, Y0 = -1.3, Y1 = 3.1;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+let words = [], word = null, tSel = null, cSel = null, f = 0, playing = true, acc = 0, last = performance.now();
+
+function button(parent, text, on, click) {
+  const b = document.createElement('button');
+  b.textContent = text; if (on) b.className = 'on'; b.onclick = click; parent.appendChild(b); return b;
+}
+async function openStage(n, w, camName) {
+  stage = n;
+  const st = INDEX.stages[n];
+  DATA = await (await fetch(st.file)).json();
+  words = st.words;
+  word = w || (DATA.cam[0] && DATA.cam[0].word) || st.has_train[0] || words[0];
+  tSel = null;
+  cSel = camName ? DATA.cam.find(c => c.name === camName) : null;
+  renderLists();
+}
+function renderScore() {
+  const box = document.getElementById('score');
+  const SUM = INDEX.summary;
+  const tags = [...new Set(SUM.map(c => c.tag))].reverse();   // 최근 테스트가 먼저
+  box.innerHTML = '';
+  tags.forEach(tag => {
+    const cs = SUM.filter(c => c.tag === tag), ok = cs.filter(c => c.ok).length;
+    const card = document.createElement('section'); card.className = 'card';
+    card.innerHTML = `<h2>${tag} 테스트 · ${cs[0].name.slice(0, 8).replace(/(\d{4})(\d{2})(\d{2})/, '$1.$2.$3')}</h2>
+      <div class="big">${Math.round(ok / cs.length * 100)}% <small>${ok} / ${cs.length} 정답</small></div>`;
+    [...new Set(cs.map(c => c.word))].forEach(w => {
+      const ws = cs.filter(c => c.word === w);
+      const wrong = ws.filter(c => !c.ok).map(c => c.pred[0][0]);
+      const row = document.createElement('div'); row.className = 'wrow';
+      row.innerHTML = `<span class="w">${w}</span><span class="marks">${ws.map(c => c.ok ? '✅' : '❌').join('')}</span>
+        <span class="why">${wrong.length ? '틀린 답: ' + wrong.join(', ') : ''}</span>`;
+      row.onclick = () => openStage(INDEX.stages.findIndex(s => s.words.includes(w)), w, ws[0].name);
+      card.appendChild(row);
+    });
+    box.appendChild(card);
+  });
+}
+function renderLists() {
+  const sb = document.getElementById('stages'); sb.innerHTML = '';
+  INDEX.stages.forEach((s, i) => button(sb, s.name, i === stage, () => openStage(i)));
+  const w = document.getElementById('words'); w.innerHTML = '';
+  const st = INDEX.stages[stage];
+  words.forEach(x => {
+    const b = button(w, x, x === word, () => { word = x; tSel = cSel = null; renderLists(); });
+    if (!st.has_train.includes(x)) b.style.opacity = 0.45;
+  });
+  const tl = document.getElementById('tlist'), cl = document.getElementById('clist');
+  tl.innerHTML = cl.innerHTML = '';
+  const ts = DATA.train.filter(t => t.word === word), cs = DATA.cam.filter(c => c.word === word);
+  if (tSel === null || !ts.includes(tSel)) tSel = ts[0] || null;
+  if (cSel === null || !cs.includes(cSel)) cSel = cs[cs.length - 1] ? cs.filter(c => c.tag === cs[cs.length - 1].tag)[0] : null;
+  ts.forEach(t => button(tl, `${t.src === 'word' ? '단어영상' : '문장'} · ${t.person}`, t === tSel, () => { tSel = t; renderLists(); }));
+  cs.forEach((c, i) => button(cl, `${c.ok ? '✅' : '❌'} ${c.tag} ${cs.filter(x => x.tag === c.tag).indexOf(c) + 1}번`, c === cSel, () => { cSel = c; renderLists(); }));
+  if (!ts.length) tl.innerHTML = '<span class="empty">이 단어는 학습 샘플이 없어요</span>';
+  if (!cs.length) cl.innerHTML = '<span class="empty">이 단어는 웹캠 녹화가 없어요</span>';
+  document.getElementById('tinfo').textContent = tSel ?
+    `${tSel.src === 'word' ? '단어 영상' : '문장에서 자른 단어'} · 사람 ${tSel.person}` : '';
+  document.getElementById('cinfo').textContent = cSel ?
+    `${cSel.ok ? '✅ 정답' : '❌ 오답'} · 인식: ${cSel.pred.map(([w, p]) => `${w} ${Math.round(p * 100)}%`).join(' / ')} · ${cSel.frames}프레임 녹화` : '';
+  draw();
+}
+
+function toPx(cv, p, mirror) {
+  const x = mirror ? -p[0] : p[0];
+  return [(x - X0) / (X1 - X0) * cv.width, (p[1] - Y0) / (Y1 - Y0) * cv.height];
+}
+function skeleton(ctx, cv, xy, opt) {
+  const { mirror, ghost, miss } = opt;
+  const seg = (a, b, color, w, dash) => {
+    const A = xy[a], B = xy[b];
+    if ((A[0] === 0 && A[1] === 0 && a !== 1) || (B[0] === 0 && B[1] === 0 && b !== 1)) return;
+    const [ax, ay] = toPx(cv, A, mirror), [bx, by] = toPx(cv, B, mirror);
+    ctx.strokeStyle = color; ctx.lineWidth = w; ctx.setLineDash(dash ? [5, 4] : []);
+    ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+  };
+  const pc = ghost ? css('--ghost') : css('--pose');
+  POSE.forEach(([a, b]) => seg(a, b, pc, ghost ? 6 : 5, false));
+  [[8, css('--lh'), miss && miss[0]], [29, css('--rh'), miss && miss[1]]].forEach(([s, c, m]) => {
+    HAND.forEach(([a, b]) => seg(s + a, s + b, ghost ? css('--ghost') : c, ghost ? 3 : 2.2, m));
+  });
+  if (!ghost) {   // 코 = 얼굴 위치 표시
+    const [nx, ny] = toPx(cv, xy[0], mirror);
+    ctx.setLineDash([]); ctx.strokeStyle = pc; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(nx, ny, cv.width * 0.06, 0, 7); ctx.stroke();
+  }
+}
+function trail(ctx, cv, seq, mirror) {
+  [[4, css('--rh')], [7, css('--lh')]].forEach(([j, c]) => {
+    ctx.strokeStyle = c; ctx.globalAlpha = 0.35; ctx.lineWidth = 2; ctx.setLineDash([]);
+    ctx.beginPath();
+    seq.forEach((fr, i) => { const [x, y] = toPx(cv, fr[j], mirror); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
+    ctx.stroke(); ctx.globalAlpha = 1;
+  });
+}
+function paint(id, s, ghostSeq) {
+  const cv = document.getElementById(id), ctx = cv.getContext('2d');
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  if (!s) return;
+  const mirror = document.getElementById('mirror').checked;
+  if (ghostSeq) skeleton(ctx, cv, ghostSeq[f], { mirror, ghost: true });
+  if (document.getElementById('trail').checked) trail(ctx, cv, s.xy, mirror);
+  skeleton(ctx, cv, s.xy[f], { mirror, miss: s.miss && s.miss[f] });
+}
+function draw() {
+  paint('tc', tSel);
+  paint('cc', cSel, document.getElementById('ghost').checked && tSel ? tSel.xy : null);
+  document.getElementById('frame').value = f;
+  document.getElementById('fno').textContent = `${f} / 59`;
+}
+function loop(now) {
+  if (playing) {
+    acc += (now - last) * Number(document.getElementById('speed').value);
+    while (acc > 1000 / 20) { acc -= 1000 / 20; f = (f + 1) % 60; }
+    draw();
+  }
+  last = now; requestAnimationFrame(loop);
+}
+document.getElementById('play').onclick = e => {
+  playing = !playing; e.target.textContent = playing ? '⏸ 멈춤' : '▶ 재생';
+};
+document.getElementById('frame').oninput = e => { f = Number(e.target.value); playing = false;
+  document.getElementById('play').textContent = '▶ 재생'; draw(); };
+['mirror', 'trail', 'ghost'].forEach(id => document.getElementById(id).onchange = draw);
+renderScore(); openStage(0); requestAnimationFrame(loop);
+</script>
+</body>
+</html>
