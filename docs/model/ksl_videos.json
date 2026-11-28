@@ -337,10 +337,10 @@
  },
  "어디": {
   "src": "sldict",
-  "id": 8799,
-  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200820/732429/MOV000243844_700X466.mp4",
+  "id": 7224,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191028/632014/MOV000257351_700X466.mp4",
   "thumb": "",
-  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8799&top_category=CTE",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7224&top_category=CTE",
   "title": ""
  },
  "여기": {
@@ -441,10 +441,10 @@
  },
  "은행": {
   "src": "sldict",
-  "id": 11464,
-  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20200825/735744/MOV000235075_700X466.mp4",
+  "id": 2111,
+  "video": "https://sldict.korean.go.kr/multimedia/multimedia_files/convert/20191016/628043/MOV000256197_700X466.mp4",
   "thumb": "",
-  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11464&top_category=CTE",
+  "page": "https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=2111&top_category=CTE",
   "title": ""
  },
  "화장실": {

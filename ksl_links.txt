@@ -44,24 +44,22 @@
 타다 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=4463&top_category=CTE&category=&searchKeyword=%ED%83%91%EC%8A%B9&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 내리다 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6177&top_category=CTE&category=&searchKeyword=%EB%82%B4%EB%A6%AC%EB%8B%A4&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 도착 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10336&top_category=CTE&category=&searchKeyword=%EB%8F%84%EC%B0%A9&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
-어디 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8799&top_category=CTE&category=&searchKeyword=%EC%96%B4%EB%94%94&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
+어디 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7224&top_category=CTE&category=&searchKeyword=%EC%96%B4%EB%94%94&searchCondition=&search_gubun=&museum_type=00&current_pos_index=1
 여기 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=8472&top_category=CTE&category=&searchKeyword=%EC%97%AC%EA%B8%B0&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 길 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6724&top_category=CTE&category=&searchKeyword=%EA%B8%B8&searchCondition=&search_gubun=&museum_type=00&current_pos_index=1
 왼쪽 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=12035&top_category=CTE&category=&searchKeyword=%EC%99%BC%EC%AA%BD&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 오른쪽 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6036&top_category=CTE&category=&searchKeyword=%EC%98%A4%EB%A5%B8%EC%AA%BD&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 사거리 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=673&top_category=CTE&category=&searchKeyword=%EC%82%AC%EA%B1%B0%EB%A6%AC&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 신호등 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=10794&top_category=CTE&category=&searchKeyword=%EC%8B%A0%ED%98%B8%EB%93%B1&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
-횡단보도 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=14063&top_category=SPE&category=&searchKeyword=%ED%9A%A1%EB%8B%A8%EB%B3%B4%EB%8F%84&searchCondition=&search_gubun=&museum_type=00&current_pos_index=1
 좌회전 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=13943&top_category=SPE&category=&searchKeyword=%EC%A2%8C%ED%9A%8C%EC%A0%84&searchCondition=&search_gubun=&museum_type=00&current_pos_index=2
 우회전 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=13818&top_category=SPE&category=&searchKeyword=%EC%9A%B0%ED%9A%8C%EC%A0%84&searchCondition=&search_gubun=&museum_type=00&current_pos_index=2
 가다 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11796&top_category=CTE&category=&searchKeyword=%EA%B0%80%EB%8B%A4&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 오다 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=7704&top_category=CTE&category=&searchKeyword=%EC%98%A4%EB%8B%A4&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 병원 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=24010&top_category=CTE&category=&searchKeyword=%EB%B3%91%EC%9B%90&searchCondition=&search_gubun=&museum_type=00&current_pos_index=1
-은행 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=11464&top_category=CTE&category=&searchKeyword=%EC%9D%80%ED%96%89&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
+은행 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=2111&top_category=CTE&category=&searchKeyword=%EC%9D%80%ED%96%89&searchCondition=&search_gubun=&museum_type=00&current_pos_index=2
 화장실 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=971&top_category=CTE&category=&searchKeyword=%ED%99%94%EC%9E%A5%EC%8B%A4&searchCondition=&search_gubun=&museum_type=00&current_pos_index=0
 백화점 https://sldict.korean.go.kr/front/sign/signContentsView.do?origin_no=6146&top_category=CTE&category=&searchKeyword=%EB%B0%B1%ED%99%94&searchCondition=&search_gubun=&museum_type=00&current_pos_index=1
 지도 https://ksldict.korean.go.kr/kslserv/sign/signWord.do?signWordId=868&from=search
-
 갈아타다 https://ksldict.korean.go.kr/kslserv/sign/signWord.do?signWordId=813&from=search
 좋다 https://ksldict.korean.go.kr/kslserv/sign/signWord.do?signWordId=1843&from=search
 싫다 https://ksldict.korean.go.kr/kslserv/sign/signWord.do?signWordId=1569&from=search

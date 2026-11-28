@@ -20,3 +20,6 @@ fonts/
 
 # 비밀 값 (나중에 LLM 키를 넣을 곳)
 .env
+
+# 사전 영상 ↔ 학습 동작 비교 화면 (개인 점검용)
+ksl_compare.html
