@@ -1082,9 +1082,15 @@
   }
 
   // 영상은 거울처럼 보여줌 (인식은 원본 방향 그대로, 그리기만 뒤집음)
+  // 화면 크기·점 색깔은 매 프레임 다시 읽으면 느려서 바뀔 때만 계산해 둠
+  let overlaySize = null, dotColors = null;
+  new ResizeObserver(() => { overlaySize = null; }).observe(overlay);
   function paint(src, sw, sh) {
-    const dpr = Math.min(devicePixelRatio || 1, 2);
-    const W = Math.round(overlay.clientWidth * dpr), H = Math.round(overlay.clientHeight * dpr);
+    if (!overlaySize) {
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      overlaySize = [Math.round(overlay.clientWidth * dpr), Math.round(overlay.clientHeight * dpr), dpr];
+    }
+    const [W, H, dpr] = overlaySize;
     if (overlay.width !== W || overlay.height !== H) { overlay.width = W; overlay.height = H; }
     const ctx = overlay.getContext('2d');
     ctx.clearRect(0, 0, W, H);
@@ -1096,8 +1102,11 @@
     ctx.drawImage(src, 0, 0, vw, vh);
     ctx.restore();
     if (!latest) return;
-    const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-    const colors = { body: css('--panel'), left: css('--ink-soft'), right: css('--panel-deep') };
+    if (!dotColors) {
+      const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+      dotColors = { body: css('--panel'), left: css('--ink-soft'), right: css('--panel-deep') };
+    }
+    const colors = dotColors;
     latest.forEach(([x, y, ok], i) => {
       if (!ok) return;
       ctx.fillStyle = i < 8 ? colors.body : i < 29 ? colors.left : colors.right;
@@ -1124,14 +1133,22 @@
     [[8, f.left], [29, f.right]].forEach(([s, h]) => { if (h) h.forEach(([x, y], k) => { dots[s + k] = [x, y, true]; }); });
     return dots;
   }
+  // 관절 인식(Holistic)은 무거워서, 녹화 중이 아닐 때는 화면에 점만 보여주면 되니 초당 약 12번만 돌림
+  // 녹화 중에는 모든 프레임을 인식함 (인식 정확도는 그대로)
+  const IDLE_GAP = 80;                                      // ms
+  let lastDetect = 0;
   function browserLoop() {
     if (video.readyState >= 2 && video.currentTime !== lastVideoTime) {
       lastVideoTime = video.currentTime;
-      const f = packFrame(holistic.detectForVideo(video, performance.now()));
-      latest = dotsOf(f);
-      if (recording) {
-        recFrames.push(f);
-        $('recText').textContent = `녹화 끝내기 · ${recFrames.length}프레임`;
+      const now = performance.now();
+      if (recording || now - lastDetect >= IDLE_GAP) {
+        lastDetect = now;
+        const f = packFrame(holistic.detectForVideo(video, now));
+        latest = dotsOf(f);
+        if (recording) {
+          recFrames.push(f);
+          $('recText').textContent = `녹화 끝내기 · ${recFrames.length}프레임`;
+        }
       }
       paint(video, video.videoWidth, video.videoHeight);
     }
@@ -1406,7 +1423,11 @@
     new ResizeObserver(() => { resize(); if (still) frame(2); }).observe(canvas);
     resize();
     if (still) { frame(2); return; }
-    const loop = ms => { frame(ms / 1000); requestAnimationFrame(loop); };
+    let lastDraw = 0;
+    const loop = ms => {                                     // 물방울은 초당 30번만 그려도 부드러움 (웹캠 인식에 힘을 더 줌)
+      if (ms - lastDraw >= 33) { lastDraw = ms; frame(ms / 1000); }
+      requestAnimationFrame(loop);
+    };
     requestAnimationFrame(loop);
   }
   startRing($('orb'));
